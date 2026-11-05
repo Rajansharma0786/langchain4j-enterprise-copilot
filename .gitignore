@@ -1,0 +1,8 @@
+node_modules/
+frontend/.stream-tests/
+frontend/dist/
+backend/target/
+.env
+.env.*
+!.env.example
+.DS_Store

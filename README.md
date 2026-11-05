@@ -1,5 +1,16 @@
 ﻿# LangChain4j Enterprise Copilot
 
+## Active development
+
+This application is being developed through a documented, AI-assisted daily workflow.
+
+- [90-session roadmap](docs/ROADMAP.md)
+- [Architecture and validation scope](docs/ARCHITECTURE.md)
+- [Daily workflow and automation disclosure](docs/DEVELOPMENT.md)
+- [Progress and test results](docs/PROGRESS.md)
+
+Run the isolated frontend streaming regression suite with `cd frontend && npm ci && npm run test:stream`.
+
 An end-to-end enterprise AI assistant built with a React frontend and a Spring Boot + LangChain4j backend. The application combines local LLM chat, document-based RAG, role-aware knowledge access, streaming responses, voice input, and database tool-calling into one practical AI copilot system.
 
 This project is designed to demonstrate how a real business AI assistant can work across documents, orders, products, roles, and voice-based workflows while keeping the frontend and backend cleanly separated.
